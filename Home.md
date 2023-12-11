@@ -11,3 +11,7 @@ Bienvenido/a a la wiki del proyecto de SinergiaCRM-API-Examples. A continuación
 5. [Procesar peticiones a la API de SinergiaCRM](https://github.com/SinergiaTIC/SinergiaCRM-API-Examples/wiki/Procesar-peticiones)
 6. [Métodos API personalizados por SinergiaCRM](https://github.com/SinergiaTIC/SinergiaCRM-API-Examples/wiki/M%C3%A9todos-personalizados-por-SinergiaCRM)
 7. [Documentación técnica](https://github.com/SinergiaTIC/SinergiaCRM-API-Examples/wiki/Documentaci%C3%B3n-t%C3%A9cnica)
+
+### Documentación oficial SuiteCRM
+
+- https://docs.suitecrm.com/developer/api/api-4_1/
