@@ -1,4 +1,4 @@
-En este apartado se detallan características técnicas a tener en cuenta cuando se vaya a crear una llamada a un método de la API 4.1 de SienrgiaCRM:
+En este apartado se detallan características técnicas a tener en cuenta cuando se vaya a crear una llamada a un método de la API 4.1 de SinergiaCRM:
 
 1. [Parámetros a indicar en las peticiones API](https://github.com/SinergiaTIC/SinergiaCRM-API-Examples/wiki/Documentaci%C3%B3n-t%C3%A9cnica#par%C3%A1metros-a-indicar-en-las-peticiones-api)
 2. [Indicar usuario creador al crear un registro](https://github.com/SinergiaTIC/SinergiaCRM-API-Examples/wiki/Documentaci%C3%B3n-t%C3%A9cnica#indicar-usuario-creador-al-crear-un-registro)
@@ -13,9 +13,9 @@ En este apartado se detallan características técnicas a tener en cuenta cuando
 
 ### Parámetros a indicar en las peticiones API
 
-Aunque vayamos a configurar un valor vacío en alguno de los parámetros a indicar en la llamada a los diferentes métodos de la API, deberemos configurar todos los parámetros que se indican en la documentación. 
+Aunque vayamos a configurar un valor vacío en alguno de los parámetros a indicar en la llamada a los diferentes métodos de la API, deberemos configurar todos los parámetros que se indican en la [documentación oficial de SuiteCRM](https://docs.suitecrm.com/developer/api/api-v4.1-methods/). 
 
-En caso de no indicar alguno de los parámetros puede provocar qué, o bien no funcione la llamada, o bien no devuelva el resultado correcto. Dependerá de si el parámetro es necesario para poder realizar la consulta y de la posición que ocupe en el array que contiene los valores de los parámetros.  
+En caso de no indicar alguno de los parámetros puede provocar qué, o bien no funcione la llamada, o bien no devuelva el resultado correcto. Dependerá de si el parámetro es necesario para poder realizar la consulta y de la posición que ocupe en el array que contiene los diferentes parámetros que espera recibir el método.  
 
 
 
