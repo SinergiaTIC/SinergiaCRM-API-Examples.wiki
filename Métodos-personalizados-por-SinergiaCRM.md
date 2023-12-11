@@ -1,0 +1,1 @@
+Métodos personalizados por SinergiaCRM
