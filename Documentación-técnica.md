@@ -1,14 +1,14 @@
 En este apartado se detallan características técnicas a tener en cuenta cuando se vaya a crear una llamada a un método de la API 4.1 de SienrgiaCRM:
 
-1. Parámetros a indicar en las peticiones API
-2. Indicar usuario creador al crear un registro
-3. Campos de tipo String y valor por defecto
-4. Formato para campos de tipo fecha o fecha y hora
-5. Campos de tipo relacionados
-6. Relaciones
-7. Relaciones especiales
-8. Nombre de tablas en el parámetro QUERY
-9. API Subqueries
+1. [Parámetros a indicar en las peticiones API](https://github.com/SinergiaTIC/SinergiaCRM-API-Examples/wiki/Documentaci%C3%B3n-t%C3%A9cnica#par%C3%A1metros-a-indicar-en-las-peticiones-api)
+2. [Indicar usuario creador al crear un registro](https://github.com/SinergiaTIC/SinergiaCRM-API-Examples/wiki/Documentaci%C3%B3n-t%C3%A9cnica#indicar-usuario-creador-al-crear-un-registro)
+3. [Campos de tipo String y valor por defecto](https://github.com/SinergiaTIC/SinergiaCRM-API-Examples/wiki/Documentaci%C3%B3n-t%C3%A9cnica#campos-de-tipo-string-y-valor-por-defecto)
+4. [Formato para campos de tipo fecha o fecha y hora](https://github.com/SinergiaTIC/SinergiaCRM-API-Examples/wiki/Documentaci%C3%B3n-t%C3%A9cnica#formato-para-campos-de-tipo-fecha-o-fecha-y-hora)
+5. [Campos de tipo relacionados](https://github.com/SinergiaTIC/SinergiaCRM-API-Examples/wiki/Documentaci%C3%B3n-t%C3%A9cnica#campos-de-tipo-relacionados)
+6. [Relaciones](https://github.com/SinergiaTIC/SinergiaCRM-API-Examples/wiki/Documentaci%C3%B3n-t%C3%A9cnica#relaciones)
+7. [Relaciones especiales](https://github.com/SinergiaTIC/SinergiaCRM-API-Examples/wiki/Documentaci%C3%B3n-t%C3%A9cnica#relaciones-especiales)
+8. [Nombre de tablas en el parámetro QUERY](https://github.com/SinergiaTIC/SinergiaCRM-API-Examples/wiki/Documentaci%C3%B3n-t%C3%A9cnica#nombre-de-tablas-en-el-par%C3%A1metro-query)
+9. [API Subqueries](https://github.com/SinergiaTIC/SinergiaCRM-API-Examples/wiki/Documentaci%C3%B3n-t%C3%A9cnica#api-subqueries)
 
 
 ### Parámetros a indicar en las peticiones API
