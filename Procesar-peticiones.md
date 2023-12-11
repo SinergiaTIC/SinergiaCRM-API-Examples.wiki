@@ -1,3 +1,5 @@
+## Realizar peticiones 
+
 Una vez realizada la configuración podremos lanzar nuestra primera petición API llamando a la URL de nuestro ordenador local (localhost o 127.0.0.1) o de nuestro servidor indicando la carpeta donde lo hayamos instalado y el fichero **app.php**. Por ejemplo, si fuese en una instalación local escribimos la siguiente URL en un navegador:  
 
     http://localhost/<carpeta_de_instalación>/app.php
