@@ -126,7 +126,7 @@ Y como ya hemos comentado, añadiendo el sufijo `_cstm` para obtener el nombre d
 - Contacts --> contacts_cstm
 - stic_Contacts_Relationships --> stic_contacts_relationships_cstm
 
-
+Podemos acceder a un ejemplo en el fichero **Ejemplos/GET/get_entry_list.php**, en el **EJEMPLO 7**.
 
 
 
