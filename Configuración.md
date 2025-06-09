@@ -1,9 +1,20 @@
 Una vez desplegado en un entorno de ejecución PHP podemos empezar a configurar las variables que nos encontramos al comienzo del fichero **app.php** 
 
 ### URL
-Podremos conectarnos tanto a la instancia de PRO como a la de TEST. Además, ya que en SinergiaCRM estamos añadiendo métodos API personalizados, la URL se diferencia de la que encontraremos en la documentación oficial de SuiteCRM. 
+Podremos conectarnos tanto a la instancia de producción como a la instancia de TEST indicando la carpeta TEST o no en la URL.
 
-    $url = '<INSTANCIA_URL>/TEST/custom/service/v4_1_SticCustom/rest.php';
+- **Instancia de producción:**  $url = '<INSTANCIA_URL>/custom/service/v4_1_SticCustom/rest.php';
+- **Instancia de TEST:**  $url = '<INSTANCIA_URL>/**TEST**/custom/service/v4_1_SticCustom/rest.php';
+
+Además, SinergiaCRM ha definido nuevos métodos API. Para disponer de ellos se recomienda usar la siguiente URL: 
+
+- $url = '<INSTANCIA_URL>/TEST/custom/service/v4_1_SticCustom/rest.php';
+
+en vez de la propuesta en a documentación oficial de SuiteCRM:
+
+- $url = '<INSTANCIA_URL>/TEST/service/v4_1/rest.php';
+
+Los métodos añadidos hasta el momento son **get_image** y **set_image**
 
 ### Credenciales
 Tendremos que indicar un usuario activo en el CRM y su contraseña
