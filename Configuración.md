@@ -14,7 +14,7 @@ en vez de la propuesta en a documentación oficial de SuiteCRM:
 
 - $url = '<INSTANCIA_URL>/TEST/service/v4_1/rest.php';
 
-Los métodos añadidos hasta el momento son **get_image** y **set_image**
+Los métodos añadidos hasta el momento están indicados en esta [página de la wiki](https://github.com/SinergiaTIC/SinergiaCRM-API-Examples/wiki/M%C3%A9todos-personalizados-por-SinergiaCRM)
 
 ### Credenciales
 Tendremos que indicar un usuario activo en el CRM y su contraseña
